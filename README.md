@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Pooja Bernice 👋</h1>
 
-<h3 align="center">I am an AI native project manager, excited to bring order to chaos, be it a program, a project or a mere problem.</h3>
+<h3 align="center">AI-native project manager turning chaos into clarity—from complex programs to everyday problems.</h3>
 
 <p align="center">
   Technical Program Manager at <b>EasyBee AI</b> · AI-native PM · Seattle, WA
