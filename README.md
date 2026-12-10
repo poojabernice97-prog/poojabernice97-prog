@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Pooja Bernice 👋</h1>
 
-<h3 align="center">I turn messy roadmaps into shipped AI, and weekend ideas into working apps.</h3>
+<h3 align="center">I am an AI native project manager, excited to bring order to chaos, be it a program, a project or a mere problem.</h3>
 
 <p align="center">
-  Technical Program Manager at <b>EasyBee AI</b> · AI-native builder · Seattle, WA
+  Technical Program Manager at <b>EasyBee AI</b> · AI-native PM · Seattle, WA
 </p>
 
 <p align="center">
@@ -15,9 +15,9 @@
 
 ### ✨ About me
 
-For five years I've worked where AI, SaaS, and IoT meet real customers. I'm the person who gets product, engineering, and stakeholders moving at the same pace. Today I run delivery for **Hive AI**, an agentic voice and chat coworker used by clients in the US and ANZ.
+For five years I have worked where AI, SaaS, and IoT meet real customers. I am the person who gets product, engineering, and stakeholders moving at the same pace. Today I run project delivery for **Hive AI**, an agentic voice and chat coworker for Self Storage industries in the US and ANZ regions.
 
-I'm also **AI-native**. I learn emerging AI tools by building with them, and then I bring what works into industries like storage, sustainability, nonprofits, and enterprise SaaS. Most of my evenings involve Cursor, a few agents, and an app that didn't exist that morning.
+I learn emerging AI tools by building with them, most of my evenings involve Cursor, a few agents, and an app that didn't exist that morning. I bring this work into diverse industries like Education, Storage, Non-profits, and Enterprise SaaS.
 
 ---
 
@@ -26,14 +26,10 @@ I'm also **AI-native**. I learn emerging AI tools by building with them, and the
 | Metric | Result | Where |
 |:--|:--|:--|
 | 💰 **ARR growth** | **+25%** ($0.64M → $1.13M) | Freshworks |
-| ⚡ **Voice AI P95 latency** | **4.5s → 3.0s** | EasyBee AI |
 | 🚀 **Feature development speed** | **+17%** with an AI-agent build-to-release cycle | EasyBee AI |
-| 🎯 **On-time milestone delivery** | **+37%** | Gaman AI |
 | 📈 **Operational efficiency** | **+22%** from a two-phase AI roadmap | Gaman AI |
 | ⏱️ **Creative approval lead time** | **−40%** (5 days → 3 days) | SVPA |
 | 🗂️ **Concurrent projects managed** | **35+** enterprise IT projects | Freshworks |
-| 🔍 **Support tickets analyzed** | **80,000+** | Freshworks |
-| 🌏 **Production voice AI clients** | **5** major storage brands, US and ANZ | EasyBee AI |
 
 <p align="center">
   <img src="https://img.shields.io/badge/Experience-5%2B%20years-6f42c1?style=flat-square" alt="5+ years">
@@ -46,7 +42,7 @@ I'm also **AI-native**. I learn emerging AI tools by building with them, and the
 ### 💼 Experience
 
 **Technical Program Manager · EasyBee AI** · *Aug 2026 – Present*<br>
-I lead delivery of production conversational AI agents that answer calls, qualify leads, and automate service. I introduced full-duplex speech-to-speech models and golden-dataset evaluations across Twilio and LangGraph deployments.
+I lead delivery of production grade conversational AI agents that answer calls, qualify leads, and automate service. I introduced full-duplex speech-to-speech models and golden-dataset evaluations across Twilio and LangGraph deployments.
 
 **AI Project Manager (Co-op) · Aosenuma – Gaman AI** · *Aug 2025 – Dec 2025*<br>
 I took 3 concurrent AI products, built on LLMs, RAG, and multi-agent systems, from inception to go-live. I also designed the AI transformation roadmap behind a 22% efficiency gain.
@@ -77,7 +73,6 @@ I directed QA for automotive IoT fleet-management projects for Daimler and Mahin
 
 - 🏠 Building **Roomies** so finding a roommate feels less like a gamble and more like a match.
 - 🐝 Growing **Buddy**, my AI thought partner for program and product managers.
-- 🤖 Piloting autonomous build-to-release cycles with AI coding agents at EasyBee AI.
 - 📚 Learning emerging AI tech, including multi-agent frameworks, voice models, and evals, and trying it in new industries.
 
 ---
